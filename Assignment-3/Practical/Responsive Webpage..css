@@ -1,0 +1,49 @@
+body
+{
+    background-color: bisque;
+    overflow-y: hidden;
+
+}
+nav ul
+{
+    background-color: black;
+    margin: 20px;
+    padding: 20px;
+}
+nav ul a
+{
+    margin: 40px;
+    padding: 10px;
+    color: white;
+}
+.box
+{
+  border: 2px outset black;
+  border-radius: 5px;
+  margin: 10px;
+}
+.box1
+{
+    border: 2px outset black;
+    border-radius: 5px;
+    margin: 10px;
+}
+ h1{
+    padding: 10px;
+}
+p{
+    padding: 10px;
+}
+footer
+{
+    text-align: center;
+    margin-top: 250px;
+    background-color: rgb(247, 243, 243);
+    border: 2px solid black;
+}
+ @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }

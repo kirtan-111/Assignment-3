@@ -1,0 +1,109 @@
+body
+{
+    background-color:#0e0e0e;
+    position: absolute;
+    overflow-x: hidden;
+}
+h1
+{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+header
+{
+    background-color:  #f6f1f0;
+    color: black;
+    height: 50px;
+    padding: 20px;
+    border-radius: 10px;
+}
+header a
+{
+    border: 2PX outset black;
+    background-color: rgb(245, 240, 240);
+    color: rgb(14, 13, 13);
+    display: inline;
+    margin: 20px;
+    padding: 10PX;
+    border-radius: 10PX;
+}
+ header a:hover
+{
+    background-color: rgb(247, 244, 244);
+    color: rgb(14, 13, 13);
+}
+input:hover
+{
+    background-color: aqua;
+}
+article
+{
+    color: rgb(241, 244, 244);
+    height: 50px;
+    width: 700px;
+    position: relative;
+    margin-bottom: 700px;
+}
+h3
+{
+    width: 800px;
+    margin-left: 50px;
+}
+h2{
+    text-align: center;
+}
+.name
+{
+    margin: 20px;
+    border: 2px outset rgb(252, 246, 246);
+    border-radius: 10px;
+
+}
+.name1
+{ 
+    margin: 20px;
+    border: 2px outset rgb(240, 232, 232);
+      border-radius: 10px;
+}
+aside 
+{
+    background-color: rgb(174, 86, 86);
+    margin-left: 1100px;
+    height: 800px;
+    width: 430px;
+    position: absolute;
+}
+.main
+{
+  width: 280px;
+  height: 180px;
+  margin: 20px;
+  padding: 20px;  
+}
+footer 
+{
+    background-color: #a5c8f0;
+    width: 1550px;
+    position: relative;
+    height: 300px;
+}
+.cad
+{
+    position: absolute;
+}
+.cad1
+{
+    position: relative;
+    left: 500px;
+}
+.cad2
+{
+    position: relative;
+     left: 1000px;
+    flex-flow: row wrap;
+    margin-top: -100px;
+}
+.main{
+    display: flex;
+}
+

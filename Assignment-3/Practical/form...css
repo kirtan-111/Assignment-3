@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(197, 227, 241);
+    box-shadow: 0 0 10px; 
+    padding-top: 120px; 
+    padding-bottom: 250px;
+    /* overflow: hidden; */
+    background-image: url(wallpaper2.jpeg);
+    
+}
+h2:hover{
+    background-color: rgb(235, 186, 200);
+    color: rgb(6, 6, 6);
+    /* border: 2px solid black; */
+}
+.container{
+    background-color: rgb(250, 249, 247);
+    /* border: 2px outset black; */
+    border-radius: 10px;
+    margin: 25px auto 0;
+    margin-top: 50px;
+    box-shadow: 5px rgb(163, 24, 24);
+    width: 550px;
+    padding: 30px;
+}
+
+.container h2 {
+    text-align: center;
+}
+
+#small{
+    background-color: rgb(237, 203, 189);
+    border: 2px solid black;
+}
+td:hover{
+    background-color: rgb(90, 210, 176);
+
+}
+
+/* CSS Element Selector */
+tr{
+    background-color: rgb(156, 119, 77);
+}
+button:hover{
+    background-color: aqua;
+}
+table{
+    margin: auto;
+}
+.button{
+display: block;
+margin: auto;
+width: 150px;
+border-radius: 20px;
+}
+td{
+    padding: 10px;
+}
